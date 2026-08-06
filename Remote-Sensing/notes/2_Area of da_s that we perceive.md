@@ -1,15 +1,21 @@
 <p align="center">  <img src="../images/area-of-das/Fig_1.jpg" width="426" alt="Fig_1"></p>
 In the previous derivation we derived the relation:
-$$\frac{dA_s}{dA_i}= \left(\frac{z}{f}\right)^2 \frac{\cos\alpha}{\cos\theta}$$
+$$
+\frac{dA_s}{dA_i}= \left(\frac{z}{f}\right)^2 \frac{\cos\alpha}{\cos\theta}
+$$
 
 Now, drop the 'f' and let the image plane be in a generic distance of x.
 So that,
-$$dA_i=\frac{dA_s\cos\theta}{(z/x)^2\cos\alpha}$$
+$$
+dA_i=\frac{dA_s\cos\theta}{(z/x)^2\cos\alpha}
+$$
 i.e the image size $dA_i$ that we perceive is dependent on the object distance. 'x' is the distance between our eye lens and the retina and is a constant.
 
 Also for now, assume that the variation of $\cos\alpha$ is not that much i.e. $\alpha$ is nearly around 0.
 Which gives us,
-$$dA_i=\frac{dA_s\cos\theta}{c}$$
+$$
+dA_i=\frac{dA_s\cos\theta}{c}
+$$
 
 <p align="center">  <img src="../images/area-of-das/Fig_2.jpg" width="386" alt="Fig_2"></p>
 

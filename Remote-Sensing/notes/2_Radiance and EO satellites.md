@@ -2,20 +2,30 @@
 
 #### Center detector pixel:
 <p align="center">  <img src="../images/radiance-and-eo-sat/Fig_1.jpg" width="426" alt="Fig_1"></p>
-$$E=L(\pi/4)\left(\frac{d}{f}\right)^2\cos^4\alpha$$
-$$d\phi_i/dA_i=L(\pi/4)\left(\frac{d}{f}\right)^2\cos^4\alpha$$
-$$d\phi_i=L(\pi/4)\left(\frac{d}{f}\right)^2\cos^4\alpha \,dA_i$$Here, 
+$$
+E=L(\pi/4)\left(\frac{d}{f}\right)^2\cos^4\alpha
+$$
+$$
+d\phi_i/dA_i=L(\pi/4)\left(\frac{d}{f}\right)^2\cos^4\alpha
+$$
+$$
+d\phi_i=L(\pi/4)\left(\frac{d}{f}\right)^2\cos^4\alpha \,dA_i
+$$Here, 
 $\alpha=0$ $\implies$ $\cos \alpha$=1
 $dA_i$ , the detector pixel size doesn't change.
 d/f , is the property of the optical system. This remains constant too.
 
 So,
-$$d\phi_i\propto L$$
+$$
+d\phi_i\propto L
+$$
 i.e. the power received at the image plane/detector is proportional to the scene radiance 
 
 #### Off-center detector pixel:
 <p align="center">  <img src="../images/radiance-and-eo-sat/Fig_2.jpg" width="426" alt="Fig_2"></p>
- $$d\phi_i\propto L\cos^4\alpha$$
+ $$
+d\phi_i\propto L\cos^4\alpha
+$$
 Due to  this $\cos^4\alpha$ term the power received by the sensor is different for the center pixel vs off-center pixel even though they get the same radiance L. Hence the sensor response to same L is different.
 I suppose a correction on $\cos ^4\alpha$ on off-center pixels can be done knowing the viewing geometry to get the same $d\phi$ for same L  and hence maintain the proportionality:  $d\phi_i \propto L$. I guess calibration of the sensor before launching them achieves this.
 

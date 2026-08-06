@@ -3,22 +3,36 @@ Doesn't the inherent nature of rough terrain of earth change the ground footprin
 
 We have the relation:
 
-$${dA_s}= \left(\frac{z}{f}\right)^2 \frac{\cos\alpha}{\cos\theta} dA_i$$
+$$
+{dA_s}= \left(\frac{z}{f}\right)^2 \frac{\cos\alpha}{\cos\theta} dA_i
+$$
 Assume a flat terrain and at-nadir view $\implies$ $\cos\theta$ =1  
 Assume a single detector capturing the image so the $\cos\alpha$ term is 1 for that detector (on center detector in case of pushbroom )
 
 So,
-$${dA_s}= \left(\frac{dA_i}{f^2}\right) z^2$$
+$$
+{dA_s}= \left(\frac{dA_i}{f^2}\right) z^2
+$$
 $dA_i$ and $f$ is constant giving us $dA_S$ $\rightarrow f(z)$ 
-Now, $$\frac{d(dA_S)}{dz} = \left(\frac{dAi}{f^2}\right) 2z $$
+Now, $$
+\frac{d(dA_S)}{dz} = \left(\frac{dAi}{f^2}\right) 2z
+$$
 First order Taylor expansion gives:
-$$\Delta dAs = \left(\frac{dAi}{f^2}\right) 2z \,\,\Delta z$$
+$$
+\Delta dAs = \left(\frac{dAi}{f^2}\right) 2z \,\,\Delta z
+$$
 
 *(is ignoring the higher order terms valid here? satisfies those remainder tests?? Bit fuzzy with the concepts currently maybe try out later)(local pdf/folder hera)
 divide by $\displaystyle dAs_{at \,certain\, z}$
-$$\frac{\Delta dAs}{dAs} = \left(\frac{dAi}{f^2}\right) \frac {2z}{dAs} \,\,\Delta z$$
-$$\frac{\Delta dAs}{dAs} = \left(\frac{dAi}{f^2}\right) \frac {2z}{\frac{dAi}{f^2}z^2} \,\,\Delta z$$
-$$\frac{\Delta dAs}{dAs_{at\,certain\,z}} = 2\frac{\Delta z}{z}$$
+$$
+\frac{\Delta dAs}{dAs} = \left(\frac{dAi}{f^2}\right) \frac {2z}{dAs} \,\,\Delta z
+$$
+$$
+\frac{\Delta dAs}{dAs} = \left(\frac{dAi}{f^2}\right) \frac {2z}{\frac{dAi}{f^2}z^2} \,\,\Delta z
+$$
+$$
+\frac{\Delta dAs}{dAs_{at\,certain\,z}} = 2\frac{\Delta z}{z}
+$$
 Suppose z=705 km (Terra) and $\Delta z = \pm$ 5 km (quite big)
 $\implies$ $\displaystyle \frac{\Delta z}{z} = 0.71$%
 

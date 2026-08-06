@@ -5,12 +5,18 @@ The figure is same as before (from the "Relationship between Scene Radiance and 
 
 <p align="center">  <img src="../images/cos-term-in-radiance/Fig_1.jpg" width="296" alt="Fig_1"></p>
 
-$$E=D_\vec{r}(\pi/4)\left(\frac{d}{f}\right)^2(\cos^4\alpha/\cos\theta)$$
+$$
+E=D_\vec{r}(\pi/4)\left(\frac{d}{f}\right)^2(\cos^4\alpha/\cos\theta)
+$$
 d/f is the optical constant
 $\alpha$ assume constant
-$$E=\frac{D_\vec{r}\,\,c}{\cos\theta}$$
+$$
+E=\frac{D_\vec{r}\,\,c}{\cos\theta}
+$$
 
-$$\frac{d\phi}{dA_i}=\frac{D_\vec{r}\,\,c}{\cos\theta}$$
+$$
+\frac{d\phi}{dA_i}=\frac{D_\vec{r}\,\,c}{\cos\theta}
+$$
 
 $\rightarrow$ Now  suppose that $D_\vec{r}$  is constant. Meaning $\displaystyle\frac{d\phi/dA_s}{d\Omega}$ is constant, which means in this hemisphere of constant radius if we take a constant patch area $\Delta S$ anywhere we get same $d\phi$. 
 

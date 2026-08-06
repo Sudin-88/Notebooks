@@ -4,14 +4,24 @@ Notice, how the terrain slope with respect to the horizontal is constant but the
 
 
  We have,
- $$\frac{dA_s}{dA_i}= \left(\frac{z}{f}\right)^2 \frac{\cos\alpha}{\cos\theta}$$
+ $$
+\frac{dA_s}{dA_i}= \left(\frac{z}{f}\right)^2 \frac{\cos\alpha}{\cos\theta}
+$$
  Taking $z,f, \alpha,dA_i$ constant we get
- $$dAs \rightarrow f(\theta)$$
- $$\frac{d(dAs)}{d\theta} = (z/f)^2\cos\alpha \,dAi \,\sec\theta \tan\theta$$
+ $$
+dAs \rightarrow f(\theta)
+$$
+ $$
+\frac{d(dAs)}{d\theta} = (z/f)^2\cos\alpha \,dAi \,\sec\theta \tan\theta
+$$
  Divide by $dAs$ and performing the first order taylor expansion gives:
  
-  $$\frac{\Delta (dAs)}{(dAs)_\theta} = \frac{(z/f)^2\cos\alpha \,dAi \,\sec\theta \tan\theta \Delta\theta}{(z/f)^2\cos\alpha \,dAi \,\sec\theta}$$
- $$\frac{\Delta (dAs)}{(dAs)_\theta} =\tan\theta \,\,\Delta \theta$$
+  $$
+\frac{\Delta (dAs)}{(dAs)_\theta} = \frac{(z/f)^2\cos\alpha \,dAi \,\sec\theta \tan\theta \Delta\theta}{(z/f)^2\cos\alpha \,dAi \,\sec\theta}
+$$
+ $$
+\frac{\Delta (dAs)}{(dAs)_\theta} =\tan\theta \,\,\Delta \theta
+$$
  For certain $\Delta\theta$ and $(dAs)_\theta$ , $dAs$ at certain $\theta$
  $\tan \theta \uparrow\, as \,\,\,\theta \uparrow \implies \Delta dAs \uparrow$
  
