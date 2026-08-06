@@ -1,0 +1,16 @@
+site_name: Remote Sensing Notes
+site_url: https://<YOUR_GITHUB_USERNAME>.github.io/Notebooks/
+
+docs_dir: Remote-Sensing
+
+use_directory_urls: false
+
+theme:
+  name: material
+
+markdown_extensions:
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
