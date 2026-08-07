@@ -1,7 +1,7 @@
 \# In case of EO satellites
 
 #### Center detector pixel:
-<p align="center">  <img src="../images/radiance-and-eo-sat/Fig_1.jpg" width="426" alt="Fig_1"></p>
+<p align="center">  <img src="../images/radiance-and-eo-sat/Fig_1.jpg" width="596" alt="Fig_1"></p>
 $$
 E=L(\pi/4)\left(\frac{d}{f}\right)^2\cos^4\alpha
 $$
@@ -22,7 +22,7 @@ $$
 i.e. the power received at the image plane/detector is proportional to the scene radiance 
 
 #### Off-center detector pixel:
-<p align="center">  <img src="../images/radiance-and-eo-sat/Fig_2.jpg" width="426" alt="Fig_2"></p>
+<p align="center">  <img src="../images/radiance-and-eo-sat/Fig_2.jpg" width="636" alt="Fig_2"></p>
  $$
 d\phi_i\propto L\cos^4\alpha
 $$
@@ -43,9 +43,9 @@ Is fig 2 equivalent as fig 1 in terms of radiance received/image irradiance??
 Can't really answer these with my current knowledge of optics. So leave them for now.
 
 
- <p align="left">  
-<img src="../images/radiance-and-eo-sat/Fig_4.jpg" width="276" alt="Fig_3">
-<img src="../images/radiance-and-eo-sat/Fig_5.jpg" width="216" alt="Fig_4">
+ <p align="center">  
+<img src="../images/radiance-and-eo-sat/Fig_4.jpg" width="376" alt="Fig_3">
+<img src="../images/radiance-and-eo-sat/Fig_5.jpg" width="316" alt="Fig_4">
 </p>
  
-<p align="center">  <img src="../images/radiance-and-eo-sat/Fig_6.jpg" width="426" alt="Fig_2"></p>
+<p align="center">  <img src="../images/radiance-and-eo-sat/Fig_6.jpg" width="526" alt="Fig_2"></p>

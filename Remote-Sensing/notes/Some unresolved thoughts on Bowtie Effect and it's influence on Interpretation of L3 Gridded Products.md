@@ -18,7 +18,7 @@ So isn’t using a 500m (higher resolution) gridded product obtained from a lowe
 Found a paper that is related to this. [https://ieeexplore.ieee.org/document/6714568](https://ieeexplore.ieee.org/document/6714568)
 Currently beyond my understanding though with the point spread stuff though.
 
-[https://amt.copernicus.org/articles/8/5277/2015/](https://amt.copernicus.org/articles/8/5277/2015/) (Not looked though)
+[https://amt.copernicus.org/articles/8/5277/2015/](https://amt.copernicus.org/articles/8/5277/2015/) (Look later)
 
 ---
 

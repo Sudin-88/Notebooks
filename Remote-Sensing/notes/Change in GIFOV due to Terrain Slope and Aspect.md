@@ -1,4 +1,4 @@
-<p align="center">  <img src="../images/gifov/Fig_1.jpg" width="426" alt="Fig_1"></p>
+<p align="center">  <img src="../images/gifov/Fig_1.jpg" width="756" alt="Fig_1"></p>
 
 Notice, how the terrain slope with respect to the horizontal is constant but the aspect of the terrain changes the footprint size and the $\cos\theta$ (The angle between the surface normal and the viewing center ray.)
 
@@ -16,13 +16,14 @@ $$
 $$
  Divide by $dAs$ and performing the first order taylor expansion gives:
  
-  $$
-\frac{\Delta (dAs)}{(dAs)_\theta} = \frac{(z/f)^2\cos\alpha \,dAi \,\sec\theta \tan\theta \Delta\theta}{(z/f)^2\cos\alpha \,dAi \,\sec\theta}
 $$
- $$
-\frac{\Delta (dAs)}{(dAs)_\theta} =\tan\theta \,\,\Delta \theta
+\frac{\Delta (dAs)}{(dAs)_{\theta}} = \frac{(z/f)^2\cos\alpha \,dAi \,\sec\theta \tan\theta \Delta\theta}{(z/f)^2\cos\alpha\,dAi \,\sec\theta}
 $$
- For certain $\Delta\theta$ and $(dAs)_\theta$ , $dAs$ at certain $\theta$
+
+$$
+\frac{\Delta (dAs)}{(dAs)_{\theta}} =\tan\theta \,\,\Delta \theta
+$$
+ For certain $\Delta \theta$ and $(dAs)_{\theta}$ , $dAs$ at certain $\theta$
  $\tan \theta \uparrow\, as \,\,\,\theta \uparrow \implies \Delta dAs \uparrow$
  
  Assuming the aspect is constant, area in higher sloped region are very sensitive to changes in $\theta$. Small change in $\theta$ at high sloped region can bring big changes in footprint area compare to same change in $\theta$ at low sloped area.

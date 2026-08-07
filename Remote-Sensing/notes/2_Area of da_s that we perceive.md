@@ -1,4 +1,4 @@
-<p align="center">  <img src="../images/area-of-das/Fig_1.jpg" width="426" alt="Fig_1"></p>
+<p align="center">  <img src="../images/area-of-das/Fig_1.jpg" width="526" alt="Fig_1"></p>
 In the previous derivation we derived the relation:
 $$
 \frac{dA_s}{dA_i}= \left(\frac{z}{f}\right)^2 \frac{\cos\alpha}{\cos\theta}
@@ -17,7 +17,7 @@ $$
 dA_i=\frac{dA_s\cos\theta}{c}
 $$
 
-<p align="center">  <img src="../images/area-of-das/Fig_2.jpg" width="386" alt="Fig_2"></p>
+<p align="center">  <img src="../images/area-of-das/Fig_2.jpg" width="500" alt="Fig_2"></p>
 
 So, the object size that we perceive ($dA_i$) is basically $dA_s\cos\theta$ i.e. the projected area of the object into the image plane just scaled by some factor 'c' that depends on the object distance.
 

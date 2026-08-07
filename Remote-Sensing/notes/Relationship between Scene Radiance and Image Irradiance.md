@@ -1,6 +1,6 @@
 
 
-<p align="center">  <img src="../images/relationship-between-scene-ddd/Fig_1.jpg" width="426" alt="Fig_1"></p>
+<p align="center">  <img src="../images/relationship-between-scene-ddd/Fig_1.jpg" width="756" alt="Fig_1"></p>
 
 
 \#Scene Radiance:
@@ -33,7 +33,7 @@ Now, Let's draw the object to image mapping done by the lens
 (We will now find the relation between object size and the size of image mapping the optical system produces on our image plane.)
 
 
-<p align="center">  <img src="../images/relationship-between-scene-ddd/Fig_2.jpg" width="426" alt="Fig_2"></p>
+<p align="center">  <img src="../images/relationship-between-scene-ddd/Fig_2.jpg" width="526" alt="Fig_2"></p>
 
 
 Here,
@@ -43,7 +43,7 @@ $d\omega_i$ = $d\omega_s$
 
 In case of $d\omega_i$ :
 
-<img src="../images/relationship-between-scene-ddd/Fig_3.jpg" width="226" alt="Fig_3">
+<img src="../images/relationship-between-scene-ddd/Fig_3.jpg" width="396" alt="Fig_3">
 
 Note that the figure is valid when the image plane is perpendicular to the optical axis.
 $$
@@ -52,7 +52,7 @@ $$
 
 In case of $d\omega_s$:
 
-<img src="../images/relationship-between-scene-ddd/Fig_4.jpg" width="196" alt="Fig_4">
+<img src="../images/relationship-between-scene-ddd/Fig_4.jpg" width="336" alt="Fig_4">
 
 $$
 d\omega_s=\frac{dA_s\cos\theta}{(z/\cos\alpha)^2}
@@ -73,7 +73,7 @@ $$
 The 'd' here is the aperture of the lens.
 
 <p align="center">  
-<img src="../images/relationship-between-scene-ddd/Fig_5.jpg" width="326" alt="Fig_5">
+<img src="../images/relationship-between-scene-ddd/Fig_5.jpg" width="426" alt="Fig_5">
 </p>
 
 

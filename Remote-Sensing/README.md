@@ -1,5 +1,5 @@
 
-**Jump to:**<br>[Foundational stuff](#foundational-stuff)<br>[Changes in GIFOV due to changes in Earth's terrain](#changes-in-gifov-due-to-changes-in-earths-terrain)<br>[Spatial Sampling](#spatial-sampling)<br>[Bowtie stuff](#bowtie-stuff)<br>[Quick links](#quick-links)
+**Jump to:**<br>[Foundational stuff](#foundational-stuff)<br>[Changes in GIFOV due to changes in Earth's terrain](#changes-in-gifov-due-to-changes-in-earths-terrain)<br>[Spatial Sampling](#spatial-sampling)<br>[Bowtie effect](#bowtie-effect)<br>[Quick links](#quick-links)
 
 ### Foundational stuff:<br>
 The following series of texts is a digital compilation of my notes trying to answer some questions that i had in mind while studying the basics of remote sensing.
@@ -18,12 +18,11 @@ The proportionality between $d\phi_i$ received at the image plane/detector and $
 ### Spatial sampling:<br>
 [Notes on Spatial sampling done by MODIS](./notes/Spatial%20Sampling%20done%20by%20MODIS.md)<br>Based on:<br>[Cropped_MODIS Level 1A Earth Location_ATBD_Version 3.0](./documents/annotated_atbd_mod28_v3.pdf)
 
-### Bowtie stuff:<br>
+### Bowtie effect:<br>
 [Some unresolved thoughts on Bowtie Effect and it's influence on Interpretation of L3 Gridded Products](notes/Some%20unresolved%20thoughts%20on%20Bowtie%20Effect%20and%20it's%20influence%20on%20Interpretation%20of%20L3%20Gridded%20Products.md)
 
 #### VIIRS and bowtie effect:<br>
-1.Unlike MODIS, VIIRS performs aggregation across track to create more horizontally uniform pixels and deletion to reduce data redundancy during transmission.<br>[Section_2_Aggregation_and_deletion](./documents/viirs%20annotated%20Extract[3-5].pdf)<br>Adopted from:<br>[Gladkova et al. (2016) – Improved VIIRS and MODIS SST Imagery]( https://www.mdpi.com/2072-4292/8/1/79)<br><br>2.[0.24km pixel aggregation](./documents/NOAA-NESDIS-Extract[36].pdf)
-3.[Interactive Visualization of Bowtie effect | Aggregation | Deletion | VIIRS ](https://oceancolor.gsfc.nasa.gov/resources/docs/bowtie/viirs/) (Noice)<br>Notice that one grid unit has exactly one color. No resampling to new grid on master map seems to have been done. This is probably created by reprojecting only the footprint corners to the master map and then creating a grid and then filling the DN values in corresponding footprints.
+1.Unlike MODIS, VIIRS performs aggregation across track to create more horizontally uniform pixels and deletion to reduce data redundancy during transmission.<br>[Section_2_Aggregation_and_deletion](./documents/viirs%20annotated%20Extract[3-5].pdf)<br>Adopted from:<br>[Gladkova et al. (2016) – Improved VIIRS and MODIS SST Imagery]( https://www.mdpi.com/2072-4292/8/1/79)<br><br>2.[0.24km pixel aggregation](./documents/NOAA-NESDIS-Extract[36].pdf)<br>3.[Interactive Visualization of Bowtie effect | Aggregation | Deletion | VIIRS ](https://oceancolor.gsfc.nasa.gov/resources/docs/bowtie/viirs/) (Noice)<br>Notice that one grid unit has exactly one color. No resampling to new grid on master map seems to have been done. This is probably created by reprojecting only the footprint corners to the master map and then creating a grid and then filling the DN values in corresponding footprints.
 
 ### Quick links:
 
@@ -34,5 +33,5 @@ Geometric transformation:<br>[Cropped_Kang-tsung Chang](./documents/Cropped_Kang
 [Image preprocessing techniques | ISRO ](https://www.youtube.com/watch?v=BZxstS0NL4A)
 
 #### Misc: 
-[Radiometry_pedrotti](./documents/Radiometry_pedrotti-introduction-to-optics-3rd.pdf)<br>[Working with spectral indices](./notes/Working%20with%20spectral%20indices.md) <br>[First Principles of Computer Vision](https://fpcv.cs.columbia.edu/)<br>[NPTEL](https://nptel.ac.in/courses/105101206)<br>Remaining: Week 7 (Thermal RS), W8 (Passive Microwave), W9 (Active Microwave), W10(Platforms) \[L35-L55]
+[Radiometry_pedrotti](./documents/Radiometry_pedrotti-introduction-to-optics-3rd.pdf)<br>[Working with spectral indices(Prof Eswar)](./notes/Working%20with%20spectral%20indices(Prof%20Eswar).md) <br>[First Principles of Computer Vision](https://fpcv.cs.columbia.edu/)<br>[NPTEL](https://nptel.ac.in/courses/105101206)<br>Remaining: Week 7 (Thermal RS), W8 (Passive Microwave), W9 (Active Microwave), W10(Platforms) \[L35-L55]
 
