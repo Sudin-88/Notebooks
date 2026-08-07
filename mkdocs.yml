@@ -1,4 +1,6 @@
 site_name: Remote Sensing Notes
+
+# Replace this later with your actual username
 site_url: https://<YOUR_GITHUB_USERNAME>.github.io/Notebooks/
 
 docs_dir: Remote-Sensing
@@ -8,9 +10,38 @@ use_directory_urls: false
 theme:
   name: material
 
+  palette:
+    - scheme: default
+      primary: blue-grey
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+    - scheme: slate
+      primary: blue-grey
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+
+  features:
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+    - search.suggest
+
 markdown_extensions:
   - pymdownx.arithmatex:
       generic: true
 
+  - nl2br
+
 extra_javascript:
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+extra_css:
+  - stylesheets/extra.css
+
+
