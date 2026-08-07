@@ -32,6 +32,9 @@ theme:
     - search.highlight
     - search.suggest
 
+nav:
+  - Home: README.md
+
 markdown_extensions:
   - pymdownx.arithmatex:
       generic: true
