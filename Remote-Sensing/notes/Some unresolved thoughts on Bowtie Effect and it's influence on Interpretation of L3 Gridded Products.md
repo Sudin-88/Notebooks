@@ -10,7 +10,9 @@ In the forum reprojection is suggested but doesn’t our gridded product(500m) g
 
 ---
 #### Unresolved question:
+
 So isn’t using a 500m (higher resolution) gridded product obtained from a lower resolution scanning problematic during quantitative analysis? Since this creates a false sense of availability of higher resolution information than what we actually took from the satellite, just like chopping up a 200\*200 pixeled image into 1000\*1000 pixeled image doesn’t necessarily mean a higher resolution even though some kind of resampling is probably done . Is reporting across-track distribution of error reported after use of these dataset common maybe?
+
 ---
 #### Is the error caused by this not that significant?
 
@@ -18,6 +20,7 @@ Found a paper that is related to this. [https://ieeexplore.ieee.org/document/671
 Currently beyond my understanding though with the point spread stuff though.
 
 [https://amt.copernicus.org/articles/8/5277/2015/](https://amt.copernicus.org/articles/8/5277/2015/) (Look later)
+
 
 ---
 
