@@ -1,0 +1,22 @@
+It's quite surprising that the southern flatlands of terai also has quite a high number of occluded pixels.
+buildings ko karan le hola ta?? india tira ni quite high number ma cha ...teta tira skyscrapers kei ko karan le hola ta???
+wonder why.
+
+btw yo terrain occlusion chai kasari calculate garhca...
+dem chaincha hola ni haian ra??
+like maybe paila chai satellite ko position huncha hami sanga at any given time
+l0 data downlink garda ephemeris data ni dincha as far as i remember...so any point in time
+ma satellite ko position thaha huncha....
+ani tesbata optical system le kun location ma point garcha aaucha ,line of sight aaucha basically
+ani based on dem kun kun location haru chai blocked cha niklahca???
+
+(...yesko bare katai ta padeko ho jasto lagcha...
+but aile herda l1 handbook ma ni chaina l2 science guide ma ni chaina.....)
+(aba aile ta time chaina ajhai probe garna, choda aile lai pachi herumla.....)
+
+btw yo testo saro occluded chai kina cha?....10 percenet jati pixel nai occlduded cha
+and the thing is occlusion isn't like concentrated...sabai thau ma cha...satellite ko motion bata
+guess garna milcha ra???...pachi ek choti try gara...
+
+
+also btw ek choti compare garnu parne different day ko terrain occluded pixels kati farak huncha vanera

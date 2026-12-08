@@ -1,13 +1,22 @@
- [LSDS-2082](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/LSDS-2082_L9-Data-Users-Handbook_v1.pdf)   
+### Notes from studying and testing Landsat products
+
+---
+[LSDS-2082](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/LSDS-2082_L9-Data-Users-Handbook_v1.pdf)   
 Landsat 9 scene "LC09\_L1TP\_141041\_20260810\_20260810\_02\_T1" was used.
+
+---
 
 <br>
 
 1\. Pixels flagged by QA_PIXEL as fill values don't exactly match with the nodata pixels in the individual images:  
 https://forum.earthdata.nasa.gov/viewtopic.php?t=8146  
-Code:&nbsp;&nbsp;qa-pixel-fill-vs-nodata-image.py
+Code:&nbsp;&nbsp;qa-pixel-fill-vs-nodata-image.py<br>
 
-<br>
+Update:<br>
+EROS replied as:<br>
+"What you are seeing is the difference in coverage between the OLI Sensor and the TIRS sensor. The QA band will cover the full extent of the OLI sensor, the TIRS sensors are slightly smaller which is why you are seeing the different edge. <br>
+Luckily the sidelap (overlap between two adjacent scenes) should cover these areas."<br>
+(Exact coverage of the sensor seems to be present in [this paper](https://www.mdpi.com/2072-4292/15/14/3524). See if the number of mismatch pixels is explained by the coverage given here some day.)
 
 2\. The data user handbook mentions that saturation for OLI-2 is quite rare. Inspection is done to see number of pixels saturated in all the bands and how many of those are saturated due to the clouds.
 
@@ -23,19 +32,14 @@ Code:&nbsp;&nbsp;qa-pixel-fill-vs-nodata-image.py
 
 
 
-no saturation flags given for thermal though, probably coz they don't saturate except during fire.  
-
-cloud saturation is quite rare in all the bands except NIR. wonder why??  
-
-seems like the locations that caused saturation in other bands absorbs in NIR. a water body?  
-
-Later: check the locations that caused the detector saturation.  
-
-
-
-Code: cloud-saturation-overlap.py
-
+-no saturation flags given in QA_RADSAT for thermal though, probably coz they only saturate on excpetional cases?<br>
+From data user handbook:<br>"While the TIRS-2 sensor is not usually affected by radiometric
+saturation, however volcanos and fires can saturate the sensor. "
 <br>
+-cloud saturation is quite rare in all the bands except NIR. wonder why??<br>
+-also it's not necessary that the clouds caused the saturation even though a pixel might be flagged as both cloud and saturated?<br>
+-Later: check the locations that caused the detector saturation. maybe this will answer this question<br>
+Code: cloud-saturation-overlap.py<br>
 
 3\. Let's inspect the number of pixels hitting the max DN count on the image vs the pixels that was flagged by QA_RADSAT.
 
@@ -52,10 +56,8 @@ Code: cloud-saturation-overlap.py
 
 
 The only discrepancy is in the SWIR bands. Pixels flagged as saturated by QA_RADSAT is significantly more than those hitting the max DN. wonder why?  
-
-The pixels getting flagged as saturated but not hitting the max DN count is probably due to resampling effects.The pixels affected by saturation probably have pixels with low DN nearby and they bring down the pixel value during resampling.  
+The pixels getting flagged as saturated but not hitting the max DN count is probably due to resampling effects? The pixels affected by saturation probably have pixels with low DN nearby and they bring down the pixel value during resampling.  Are there any other explanation too? Check it out later.<br>
 why only on SWIR region for this scene though?  
-
 Code: sanity check remaining
 
 <br>
@@ -67,6 +69,7 @@ Landsat 8 and Landsat 9 data are delivered in 16-bit unsigned integer format whi
 Investigate later.  
 https://www.usgs.gov/landsat-missions/landsat-8
 
+### SR retrieval project:
 
-
-
+1\. Terrain occlusion: [Folder (draft)](https://github.com/Sudin-88/Notebooks/tree/main/landsat-data-exploration/terrain-occlusion) <br>
+2\. [Visual inspection of water and snow mask](notes/visual-inspection-of-masks.md)
