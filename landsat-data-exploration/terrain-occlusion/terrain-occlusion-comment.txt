@@ -1,3 +1,6 @@
+handbook bata "The terrain occlusion bit is set when the desired terrain is not visible from the sensor
+due to intervening terrain."
+
 It's quite surprising that the southern flatlands of terai also has quite a high number of occluded pixels.
 buildings ko karan le hola ta?? india tira ni quite high number ma cha ...teta tira skyscrapers kei ko karan le hola ta???
 wonder why.
@@ -20,3 +23,4 @@ guess garna milcha ra???...pachi ek choti try gara...
 
 
 also btw ek choti compare garnu parne different day ko terrain occluded pixels kati farak huncha vanera
+

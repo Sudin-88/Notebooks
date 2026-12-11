@@ -72,4 +72,6 @@ https://www.usgs.gov/landsat-missions/landsat-8
 ### SR retrieval project:
 
 1\. Terrain occlusion: [Folder (draft)](https://github.com/Sudin-88/Notebooks/tree/main/landsat-data-exploration/terrain-occlusion) <br>
-2\. [Visual inspection of water and snow mask](notes/visual-inspection-of-masks.md)
+2\. [Visual inspection of water and snow mask](notes/visual-inspection-of-masks.md)<br>
+3\. [Cloud shadow (reddit)](https://www.reddit.com/r/gis/comments/vtp6jx/data_problems_in_landsat_qa_band/
+)
